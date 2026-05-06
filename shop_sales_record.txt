@@ -1,0 +1,78 @@
+========================================
+             ELECTRONIC SHOP
+             INVOICE: #8F392008
+========================================
+Customer Name  : Farhan Ali
+Phone Number   : +923001234567
+----------------------------------------
+Purchased Items:
+- Dawlance AC: $1200.00 (Discount: -$120.00)
+- Samsung Refrigerator: $1500.00 (Discount: -$75.00)
+----------------------------------------
+Subtotal       : $2700.00
+Total Discount : -$195.00
+Tax (18%)      : $450.90
+Grand Total    : $2955.90
+Payment Plan   : Full Payment
+Payment Detail : Total Paid: $2955.90
+========================================
+
+
+========================================
+             ELECTRONIC SHOP
+             INVOICE: #A6F9CF14
+========================================
+Customer Name  : Zara Ahmed
+Phone Number   : +923007654321
+----------------------------------------
+Purchased Items:
+- Haier WashingMachine: $600.00 (Discount: -$50.00)
+----------------------------------------
+Subtotal       : $600.00
+Total Discount : -$50.00
+Tax (18%)      : $99.00
+Grand Total    : $649.00
+Payment Plan   : Installment Plan (6 Months)
+Payment Detail : Monthly Payment: 6 x $108.17/month
+========================================
+
+
+========================================
+             ELECTRONIC SHOP
+             INVOICE: #41687B8C
+========================================
+Customer Name  : Farhan Ali
+Phone Number   : +923001234567
+----------------------------------------
+Purchased Items:
+- Dawlance AC: $1200.00 (Discount: -$120.00)
+- Samsung Refrigerator: $1500.00 (Discount: -$75.00)
+----------------------------------------
+Subtotal       : $2700.00
+Total Discount : -$195.00
+Tax (18%)      : $450.90
+Grand Total    : $2955.90
+Payment Plan   : Full Payment
+Payment Detail : Total Paid: $2955.90
+========================================
+
+
+========================================
+             ELECTRONIC SHOP
+             INVOICE: #A7A8DACF
+========================================
+Customer Name  : Zara Ahmed
+Phone Number   : +923007654321
+----------------------------------------
+Purchased Items:
+- Haier WashingMachine: $600.00 (Discount: -$50.00)
+----------------------------------------
+Subtotal       : $600.00
+Total Discount : -$50.00
+Tax (18%)      : $99.00
+Grand Total    : $649.00
+Payment Plan   : Installment Plan (6 Months)
+Payment Detail : Monthly Payment: 6 x $108.17/month
+========================================
+
+

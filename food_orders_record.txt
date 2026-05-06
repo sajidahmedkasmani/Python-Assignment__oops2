@@ -1,0 +1,63 @@
+========================================
+             FOOD ORDER INVOICE
+========================================
+Order ID       : ORD-6361CBB1
+Customer Name  : Ahmed
+Phone Number   : +923001122334
+Payment Method : Card
+----------------------------------------
+Ordered Items:
+- Large Fajita Pizza x1: Rs. 1500.00
+- Zinger Burger (Double Patty) x2: Rs. 1100.00
+- Soft Drink (500ml) x3: Rs. 360.00
+----------------------------------------
+Subtotal       : Rs. 2960.00
+Discount (10%) : Rs. -296.00
+Tax (15%)      : Rs. 399.60
+----------------------------------------
+Grand Total    : Rs. 3063.60
+========================================
+
+
+========================================
+             FOOD ORDER INVOICE
+========================================
+Order ID       : ORD-EE265FB9
+Customer Name  : Ahmed
+Phone Number   : +923001122334
+Payment Method : Card
+----------------------------------------
+Ordered Items:
+- Large Fajita Pizza x1: Rs. 1500.00
+- Zinger Burger (Double Patty) x2: Rs. 1100.00
+- Soft Drink (500ml) x3: Rs. 360.00
+----------------------------------------
+Subtotal       : Rs. 2960.00
+Discount (10%) : Rs. -296.00
+Tax (15%)      : Rs. 399.60
+----------------------------------------
+Grand Total    : Rs. 3063.60
+========================================
+
+
+========================================
+             FOOD ORDER INVOICE
+========================================
+Order ID       : ORD-1F84A9D0
+Customer Name  : Ahmed
+Phone Number   : +923001122334
+Payment Method : Card
+----------------------------------------
+Ordered Items:
+- Large Fajita Pizza x1: Rs. 1500.00
+- Zinger Burger (Double Patty) x2: Rs. 1100.00
+- Soft Drink (500ml) x3: Rs. 360.00
+----------------------------------------
+Subtotal       : Rs. 2960.00
+Discount (10%) : Rs. -296.00
+Tax (15%)      : Rs. 399.60
+----------------------------------------
+Grand Total    : Rs. 3063.60
+========================================
+
+
